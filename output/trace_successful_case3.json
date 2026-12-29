@@ -1,0 +1,50 @@
+{
+  "case": 3,
+  "behaviour": "Presses 1, then says 'Actually, I will not be home'",
+  "outcome": "reschedule",
+  "agent_message": "Noted, you will not be home. I have marked this for rescheduling; we will offer you the next available slots.",
+  "details": {
+    "appliance": "ac",
+    "problem": null,
+    "landmark": null,
+    "preferred_slot": null,
+    "time_hint": null,
+    "intent_change": "reschedule",
+    "urgent": false,
+    "opt_out": false,
+    "language": "en"
+  },
+  "needs_human": false,
+  "human_reason": null,
+  "decisions": [
+    "Pressed 1: visit confirmed, move to detail collection.",
+    "Confirmed then said not home: treated as reschedule, original slot freed.",
+    "Final outcome for V03: reschedule."
+  ],
+  "transcript": [
+    {
+      "speaker": "agent",
+      "text": "Namaste Meena Iyer, this is Shramii repairs. Your tv visit is tomorrow 09:00-11:00. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+    },
+    {
+      "speaker": "customer",
+      "text": "[keypress: 1]"
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, your visit is confirmed for tomorrow."
+    },
+    {
+      "speaker": "agent",
+      "text": "Please tell me the appliance problem, a nearby landmark, and your preferred time slot."
+    },
+    {
+      "speaker": "customer",
+      "text": "Actually, I will not be home tomorrow."
+    },
+    {
+      "speaker": "agent",
+      "text": "Noted, you will not be home. I have marked this for rescheduling; we will offer you the next available slots."
+    }
+  ]
+}

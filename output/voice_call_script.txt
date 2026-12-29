@@ -1,0 +1,5 @@
+Agent: Namaste Asha Verma, this is Shramii repairs. Your fridge visit is tomorrow, nine to eleven in the morning. Press one to confirm tomorrow's visit, two to cancel, three to reschedule.
+Customer: One. Fridge thanda nahi kar raha, near MG Road, subah nau baje aa jao.
+Agent: Thank you, your visit is confirmed for tomorrow. The technician will call thirty minutes before reaching your home. Please keep the appliance accessible.
+Customer: How much will the repair cost?
+Agent: I don't have that information, so I won't guess. A team member will call you with the exact answer. The visiting charge is two hundred ninety nine rupees, adjusted against the repair bill.

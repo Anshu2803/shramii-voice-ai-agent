@@ -1,0 +1,55 @@
+{
+  "case": 7,
+  "behaviour": "Asks 'How much will the repair cost?' (agent does not know)",
+  "outcome": "confirmed",
+  "agent_message": "I don't have that information, so I won't guess. A team member will call you with the exact answer.",
+  "details": {
+    "appliance": "microwave",
+    "problem": "Microwave band hai, near Station Road.'",
+    "landmark": "Station Road",
+    "preferred_slot": null,
+    "time_hint": null,
+    "intent_change": null,
+    "urgent": false,
+    "opt_out": false,
+    "language": "en"
+  },
+  "needs_human": true,
+  "human_reason": "Question not in FAQ/price list",
+  "decisions": [
+    "Pressed 1: visit confirmed, move to detail collection.",
+    "RAG found no answer: said so and handed to human instead of hallucinating.",
+    "Human handoff: Question not in FAQ/price list.",
+    "Final outcome for V06: confirmed."
+  ],
+  "transcript": [
+    {
+      "speaker": "agent",
+      "text": "Namaste Vikram Das, this is Shramii repairs. Your microwave visit is tomorrow 11:00-13:00. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+    },
+    {
+      "speaker": "customer",
+      "text": "[keypress: 1]"
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, your visit is confirmed for tomorrow."
+    },
+    {
+      "speaker": "agent",
+      "text": "Please tell me the appliance problem, a nearby landmark, and your preferred time slot."
+    },
+    {
+      "speaker": "customer",
+      "text": "Microwave band hai, near Station Road."
+    },
+    {
+      "speaker": "agent",
+      "text": "I don't have that information, so I won't guess. A team member will call you with the exact answer."
+    },
+    {
+      "speaker": "system",
+      "text": "Handed to human: Question not in FAQ/price list"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+[
+  {
+    "visit_id": "V01",
+    "customer": "Asha Verma",
+    "phone": "+91-9000000001",
+    "appliance": "fridge",
+    "technician": "T1",
+    "slot": "09:00-11:00",
+    "status": "held_invalid_key",
+    "reason": "Invalid key; slot held, prompt repeated."
+  },
+  {
+    "visit_id": "V02",
+    "customer": "Rohit Singh",
+    "phone": "+91-9000000002",
+    "appliance": "ac",
+    "technician": "T2",
+    "slot": "09:00-11:00",
+    "status": "held_no_answer",
+    "reason": "No answer; slot held pending one retry."
+  },
+  {
+    "visit_id": "V03",
+    "customer": "Meena Iyer",
+    "phone": "+91-9000000003",
+    "appliance": "tv",
+    "technician": "T3",
+    "slot": "09:00-11:00",
+    "status": "reschedule",
+    "reason": "Customer reschedule; slot freed."
+  },
+  {
+    "visit_id": "V04",
+    "customer": "Karan Patel",
+    "phone": "+91-9000000004",
+    "appliance": "washing_machine",
+    "technician": "T1",
+    "slot": "11:00-13:00",
+    "status": "reschedule",
+    "reason": "Customer reschedule; slot freed."
+  },
+  {
+    "visit_id": "V05",
+    "customer": "Sunita Rao",
+    "phone": "+91-9000000005",
+    "appliance": "geyser",
+    "technician": "T2",
+    "slot": "11:00-13:00",
+    "status": "confirmed",
+    "reason": "Customer confirmed."
+  },
+  {
+    "visit_id": "V06",
+    "customer": "Vikram Das",
+    "phone": "+91-9000000006",
+    "appliance": "microwave",
+    "technician": "T3",
+    "slot": "11:00-13:00",
+    "status": "confirmed",
+    "reason": "Customer confirmed."
+  },
+  {
+    "visit_id": "V07",
+    "customer": "Priya Nair",
+    "phone": "+91-9000000007",
+    "appliance": "fridge",
+    "technician": "T1",
+    "slot": "14:00-16:00",
+    "status": "confirmed",
+    "reason": "Customer confirmed."
+  },
+  {
+    "visit_id": "V08",
+    "customer": "Arjun Mehta",
+    "phone": "+91-9000000008",
+    "appliance": "ac",
+    "technician": "T2",
+    "slot": "14:00-16:00",
+    "status": "opt_out",
+    "reason": "Customer opt_out; slot freed."
+  },
+  {
+    "visit_id": "V09",
+    "customer": "Divya Joshi",
+    "phone": "+91-9000000009",
+    "appliance": "fridge",
+    "technician": "T3",
+    "slot": "14:00-16:00",
+    "status": "confirmed",
+    "reason": "Customer confirmed."
+  },
+  {
+    "visit_id": "V10",
+    "customer": "Nikhil Shah",
+    "phone": "+91-9000000010",
+    "appliance": "washing_machine",
+    "technician": "T1",
+    "slot": "16:00-18:00",
+    "status": "confirmed",
+    "reason": "Customer confirmed."
+  },
+  {
+    "visit_id": "W-Farah Khan",
+    "customer": "Farah Khan",
+    "appliance": "fridge",
+    "technician": "T3",
+    "slot": "09:00-11:00",
+    "status": "waitlist_promoted",
+    "reason": "Freed slot filled from waiting list; T3 has fridge skill."
+  },
+  {
+    "visit_id": "FREE-V04",
+    "customer": "-",
+    "appliance": "washing_machine",
+    "technician": "T1",
+    "slot": "11:00-13:00",
+    "status": "slot_free",
+    "reason": "No waiting-list customer matches this technician's skills."
+  },
+  {
+    "visit_id": "W-Gopal Yadav",
+    "customer": "Gopal Yadav",
+    "appliance": "ac",
+    "technician": "T2",
+    "slot": "14:00-16:00",
+    "status": "waitlist_promoted",
+    "reason": "Freed slot filled from waiting list; T2 has ac skill."
+  },
+  {
+    "visit_id": "W-Lata Mishra",
+    "customer": "Lata Mishra",
+    "appliance": "tv",
+    "technician": "-",
+    "slot": "14:00-16:00",
+    "status": "still_waiting",
+    "reason": "No matching freed slot; stays on waiting list."
+  },
+  {
+    "visit_id": "W-Manish Gupta",
+    "customer": "Manish Gupta",
+    "appliance": "geyser",
+    "technician": "-",
+    "slot": "16:00-18:00",
+    "status": "still_waiting",
+    "reason": "No matching freed slot; stays on waiting list."
+  }
+]

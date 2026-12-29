@@ -1,0 +1,42 @@
+[
+  {
+    "visit_id": "V01",
+    "keypress": "7",
+    "outcome": "invalid_key"
+  },
+  {
+    "visit_id": "V02",
+    "keypress": null,
+    "outcome": "no_answer"
+  },
+  {
+    "visit_id": "V03",
+    "keypress": "1",
+    "outcome": "reschedule"
+  },
+  {
+    "visit_id": "V04",
+    "keypress": "3",
+    "outcome": "reschedule"
+  },
+  {
+    "visit_id": "V07",
+    "keypress": "3",
+    "outcome": "slot_full_offered_alternatives"
+  },
+  {
+    "visit_id": "V05",
+    "keypress": "1",
+    "outcome": "confirmed"
+  },
+  {
+    "visit_id": "V06",
+    "keypress": "1",
+    "outcome": "confirmed"
+  },
+  {
+    "visit_id": "V08",
+    "keypress": "1",
+    "outcome": "opt_out"
+  }
+]

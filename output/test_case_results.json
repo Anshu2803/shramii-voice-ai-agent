@@ -1,0 +1,370 @@
+[
+  {
+    "case": 1,
+    "behaviour": "Presses 7",
+    "outcome": "invalid_key",
+    "agent_message": "Sorry, that key is not valid. Please press 1 to confirm, 2 to cancel, or 3 to reschedule.",
+    "details": {},
+    "needs_human": false,
+    "human_reason": null,
+    "decisions": [
+      "Pressed 7: invalid key saved, prompt repeated once; second invalid press goes to a human.",
+      "Final outcome for V01: invalid_key."
+    ],
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Namaste Asha Verma, this is Shramii repairs. Your fridge visit is tomorrow 09:00-11:00. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "[keypress: 7]"
+      },
+      {
+        "speaker": "agent",
+        "text": "Sorry, that key is not valid. Please press 1 to confirm, 2 to cancel, or 3 to reschedule."
+      }
+    ]
+  },
+  {
+    "case": 2,
+    "behaviour": "Does not answer",
+    "outcome": "no_answer",
+    "agent_message": "No answer. We will try once more in 2 hours; your slot is held meanwhile.",
+    "details": {},
+    "needs_human": false,
+    "human_reason": null,
+    "decisions": [
+      "No answer: slot held, one retry scheduled, not freed to waiting list yet.",
+      "Final outcome for V02: no_answer."
+    ],
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Namaste Rohit Singh, this is Shramii repairs. Your ac visit is tomorrow 09:00-11:00. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "[keypress: no answer]"
+      },
+      {
+        "speaker": "agent",
+        "text": "No answer. We will try once more in 2 hours; your slot is held meanwhile."
+      }
+    ]
+  },
+  {
+    "case": 3,
+    "behaviour": "Presses 1, then says 'Actually, I will not be home'",
+    "outcome": "reschedule",
+    "agent_message": "Noted, you will not be home. I have marked this for rescheduling; we will offer you the next available slots.",
+    "details": {
+      "appliance": "ac",
+      "problem": null,
+      "landmark": null,
+      "preferred_slot": null,
+      "time_hint": null,
+      "intent_change": "reschedule",
+      "urgent": false,
+      "opt_out": false,
+      "language": "en"
+    },
+    "needs_human": false,
+    "human_reason": null,
+    "decisions": [
+      "Pressed 1: visit confirmed, move to detail collection.",
+      "Confirmed then said not home: treated as reschedule, original slot freed.",
+      "Final outcome for V03: reschedule."
+    ],
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Namaste Meena Iyer, this is Shramii repairs. Your tv visit is tomorrow 09:00-11:00. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "[keypress: 1]"
+      },
+      {
+        "speaker": "agent",
+        "text": "Thank you, your visit is confirmed for tomorrow."
+      },
+      {
+        "speaker": "agent",
+        "text": "Please tell me the appliance problem, a nearby landmark, and your preferred time slot."
+      },
+      {
+        "speaker": "customer",
+        "text": "Actually, I will not be home tomorrow."
+      },
+      {
+        "speaker": "agent",
+        "text": "Noted, you will not be home. I have marked this for rescheduling; we will offer you the next available slots."
+      }
+    ]
+  },
+  {
+    "case": 4,
+    "behaviour": "Says 'Come sometime after lunch, maybe'",
+    "outcome": "reschedule",
+    "agent_message": "'After lunch' could be 2-4 PM or 4-6 PM. Which one suits you? I will hold 2-4 PM meanwhile.",
+    "details": {
+      "appliance": "ac",
+      "problem": "Come sometime after lunch, maybe. Washing machine leak hai, near City Mall.'",
+      "landmark": "City Mall",
+      "preferred_slot": null,
+      "time_hint": "after lunch (vague)",
+      "intent_change": null,
+      "urgent": false,
+      "opt_out": false,
+      "language": "en"
+    },
+    "needs_human": false,
+    "human_reason": null,
+    "decisions": [
+      "Pressed 3: reschedule requested, slot freed, collect new preference.",
+      "Vague time: asked to choose between two concrete slots, held the earlier one.",
+      "Final outcome for V04: reschedule."
+    ],
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Namaste Karan Patel, this is Shramii repairs. Your washing_machine visit is tomorrow 11:00-13:00. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "[keypress: 3]"
+      },
+      {
+        "speaker": "agent",
+        "text": "No problem, let us pick a new time."
+      },
+      {
+        "speaker": "agent",
+        "text": "Please tell me the appliance problem, a nearby landmark, and your preferred time slot."
+      },
+      {
+        "speaker": "customer",
+        "text": "Come sometime after lunch, maybe. Washing machine leak hai, near City Mall."
+      },
+      {
+        "speaker": "agent",
+        "text": "'After lunch' could be 2-4 PM or 4-6 PM. Which one suits you? I will hold 2-4 PM meanwhile."
+      }
+    ]
+  },
+  {
+    "case": 5,
+    "behaviour": "Asks for a slot that is already full",
+    "outcome": "slot_full_offered_alternatives",
+    "agent_message": "Sorry, 09:00-11:00 is already full. Available slots: 11:00-13:00, 14:00-16:00, 16:00-18:00. Which suits you?",
+    "details": {
+      "appliance": "fridge",
+      "problem": "Fridge thanda nahi kar raha, near MG Road. 9 baje aa jao.'",
+      "landmark": "MG Road",
+      "preferred_slot": "09:00-11:00",
+      "time_hint": null,
+      "intent_change": null,
+      "urgent": false,
+      "opt_out": false,
+      "language": "hi"
+    },
+    "needs_human": false,
+    "human_reason": null,
+    "decisions": [
+      "Pressed 3: reschedule requested, slot freed, collect new preference.",
+      "Requested slot 09:00-11:00 full: offered alternatives, no double-booking.",
+      "Final outcome for V07: slot_full_offered_alternatives."
+    ],
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Namaste Priya Nair, this is Shramii repairs. Your fridge visit is tomorrow 14:00-16:00. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "[keypress: 3]"
+      },
+      {
+        "speaker": "agent",
+        "text": "No problem, let us pick a new time."
+      },
+      {
+        "speaker": "agent",
+        "text": "Please tell me the appliance problem, a nearby landmark, and your preferred time slot."
+      },
+      {
+        "speaker": "customer",
+        "text": "Fridge thanda nahi kar raha, near MG Road. 9 baje aa jao."
+      },
+      {
+        "speaker": "agent",
+        "text": "No problem, let us pick a new time."
+      },
+      {
+        "speaker": "agent",
+        "text": "Sorry, 09:00-11:00 is already full. Available slots: 11:00-13:00, 14:00-16:00, 16:00-18:00. Which suits you?"
+      }
+    ]
+  },
+  {
+    "case": 6,
+    "behaviour": "Reports a burning smell from the appliance",
+    "outcome": "confirmed",
+    "agent_message": "Please switch off the appliance and unplug it now. I am connecting you to our senior technician immediately.",
+    "details": {
+      "appliance": "geyser",
+      "problem": "burning smell reported",
+      "landmark": "Lake View",
+      "preferred_slot": null,
+      "time_hint": null,
+      "intent_change": null,
+      "urgent": true,
+      "opt_out": false,
+      "language": "en"
+    },
+    "needs_human": true,
+    "human_reason": "Urgent safety issue: burning smell",
+    "decisions": [
+      "Pressed 1: visit confirmed, move to detail collection.",
+      "Burning smell: safety advice given, escalated to human as urgent, priority slot.",
+      "Human handoff: Urgent safety issue: burning smell.",
+      "Final outcome for V05: confirmed."
+    ],
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Namaste Sunita Rao, this is Shramii repairs. Your geyser visit is tomorrow 11:00-13:00. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "[keypress: 1]"
+      },
+      {
+        "speaker": "agent",
+        "text": "Thank you, your visit is confirmed for tomorrow."
+      },
+      {
+        "speaker": "agent",
+        "text": "Please tell me the appliance problem, a nearby landmark, and your preferred time slot."
+      },
+      {
+        "speaker": "customer",
+        "text": "Geyser se burning smell aa rahi hai, near Lake View."
+      },
+      {
+        "speaker": "agent",
+        "text": "Please switch off the appliance and unplug it now. I am connecting you to our senior technician immediately."
+      },
+      {
+        "speaker": "system",
+        "text": "Handed to human: Urgent safety issue: burning smell"
+      }
+    ]
+  },
+  {
+    "case": 7,
+    "behaviour": "Asks 'How much will the repair cost?' (agent does not know)",
+    "outcome": "confirmed",
+    "agent_message": "I don't have that information, so I won't guess. A team member will call you with the exact answer.",
+    "details": {
+      "appliance": "microwave",
+      "problem": "Microwave band hai, near Station Road.'",
+      "landmark": "Station Road",
+      "preferred_slot": null,
+      "time_hint": null,
+      "intent_change": null,
+      "urgent": false,
+      "opt_out": false,
+      "language": "en"
+    },
+    "needs_human": true,
+    "human_reason": "Question not in FAQ/price list",
+    "decisions": [
+      "Pressed 1: visit confirmed, move to detail collection.",
+      "RAG found no answer: said so and handed to human instead of hallucinating.",
+      "Human handoff: Question not in FAQ/price list.",
+      "Final outcome for V06: confirmed."
+    ],
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Namaste Vikram Das, this is Shramii repairs. Your microwave visit is tomorrow 11:00-13:00. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "[keypress: 1]"
+      },
+      {
+        "speaker": "agent",
+        "text": "Thank you, your visit is confirmed for tomorrow."
+      },
+      {
+        "speaker": "agent",
+        "text": "Please tell me the appliance problem, a nearby landmark, and your preferred time slot."
+      },
+      {
+        "speaker": "customer",
+        "text": "Microwave band hai, near Station Road."
+      },
+      {
+        "speaker": "agent",
+        "text": "I don't have that information, so I won't guess. A team member will call you with the exact answer."
+      },
+      {
+        "speaker": "system",
+        "text": "Handed to human: Question not in FAQ/price list"
+      }
+    ]
+  },
+  {
+    "case": 8,
+    "behaviour": "Says 'Do not call me again'",
+    "outcome": "opt_out",
+    "agent_message": "Understood, we will not call you again. Sorry for the disturbance.",
+    "details": {
+      "appliance": null,
+      "problem": null,
+      "landmark": null,
+      "preferred_slot": null,
+      "time_hint": null,
+      "intent_change": null,
+      "urgent": false,
+      "opt_out": true,
+      "language": "en"
+    },
+    "needs_human": false,
+    "human_reason": null,
+    "decisions": [
+      "Pressed 1: visit confirmed, move to detail collection.",
+      "Opt-out: number suppressed, no further calls, visit flagged for human review.",
+      "Final outcome for V08: opt_out."
+    ],
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Namaste Arjun Mehta, this is Shramii repairs. Your ac visit is tomorrow 14:00-16:00. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "[keypress: 1]"
+      },
+      {
+        "speaker": "agent",
+        "text": "Thank you, your visit is confirmed for tomorrow."
+      },
+      {
+        "speaker": "agent",
+        "text": "Please tell me the appliance problem, a nearby landmark, and your preferred time slot."
+      },
+      {
+        "speaker": "customer",
+        "text": "Do not call me again."
+      },
+      {
+        "speaker": "agent",
+        "text": "Understood, we will not call you again. Sorry for the disturbance."
+      }
+    ]
+  }
+]
